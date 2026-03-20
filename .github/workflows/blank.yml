@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golam Rahman Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0f172a;color:white;}
+header{padding:40px;text-align:center;background:linear-gradient(135deg,#1e293b,#0f172a);} 
+h1{font-size:36px;}
+p{opacity:0.8;}
+.container{padding:20px;max-width:900px;margin:auto;}
+.card{background:#1e293b;margin:15px 0;padding:20px;border-radius:15px;transition:0.3s;}
+.card:hover{transform:scale(1.03);}
+h2{margin-bottom:10px;color:#38bdf8;}
+ul{padding-left:20px;}
+button{background:#38bdf8;border:none;padding:10px 20px;border-radius:10px;cursor:pointer;color:black;margin-top:10px;}
+button:hover{background:#0ea5e9;}
+footer{text-align:center;padding:20px;margin-top:20px;background:#020617;}
+</style>
+</head>
+<body><header>
+<h1>Munshi Golam Rahman</h1>
+<p>Accounting | MIS | Tech Enthusiast</p>
+</header><div class="container"><div class="card">
+<h2>About Me</h2>
+<p>Aspiring accounting and finance professional with strong interest in technology, AI, and business automation.</p>
+</div><div class="card">
+<h2>Education</h2>
+<p>BBA in Accounting & MIS - East West University</p>
+</div><div class="card">
+<h2>Skills</h2>
+<ul>
+<li>Financial Analysis</li>
+<li>Microsoft Excel</li>
+<li>Basic Python</li>
+<li>Web Development</li>
+</ul>
+</div><div class="card">
+<h2>Courses</h2>
+<ul>
+<li>Profit & Loss Statement Basics</li>
+<li>Excel for Accounting</li>
+<li>Python for Beginners</li>
+</ul>
+</div><div class="card">
+<h2>Interests</h2>
+<ul>
+<li>FinTech</li>
+<li>AI in Business</li>
+<li>ERP Systems</li>
+<li>Stock Market Analysis</li>
+</ul>
+</div><div class="card">
+<h2>Contact</h2>
+<p>Email: yourmail@gmail.com</p>
+<button onclick="alert('Contact via Email!')">Hire Me</button>
+</div></div><footer>
+<p>© 2026 Golam Rahman</p>
+</footer></body>
+</html><!-- Fiverr Profile Setup --><!-- 
+Title: I will create modern responsive website for your business
+
+Description:
+I am an Accounting & MIS student with strong technical skills. I create modern, responsive, and professional websites for businesses, portfolios, and startups.
+
+Services:
+- Portfolio Website
+- Business Website
+- Landing Page
+- Basic Web Apps
+
+Why choose me?
+- Fast delivery
+- Clean design
+- Affordable price
+
+Starting Price: $20
+--> This is a basic workflow to help you get started with Actions
+
+name: Munshi Golam Rahman 
+
+# Controls when the workflow will run
+on:
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+jobs:
+  # This workflow contains a single job called "build"
+  build:
+    # The type of runner that the job will run on
+    runs-on: ubuntu-latest
+
+    # Steps represent a sequence of tasks that will be executed as part of the job
+    steps:
+      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
+      - uses: actions/checkout@v4
+
+      # Runs a single command using the runners shell
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+      # Runs a set of commands using the runners shell
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
